@@ -1,0 +1,28 @@
+{% extends 'admin_core/base.html' %}
+{% load static %}
+{% block dashboard %} current {% endblock %}
+
+{% block title %}  Dashboard {% endblock %}
+
+{% block content %}
+     <main id="pgmain">
+     <!-- Language: HTML, CSS -->
+
+<h1 class="np-10">Dashboard</h1>
+   <div class="dashboard">
+    <div class="card" style="background-color: #283039">
+      <h2>Gallery</h2>
+      <p>{{total_gallery}}</p>
+    </div>
+    <div class="card" style="background-color: #283039">
+      <h2>Banks</h2>
+      <p>{{total_doante}}</p>
+    </div>
+    <div class="card" style="background-color: #283039">
+      <h2>Message</h2>
+      <p>{{total_msg}}</p>
+    </div>
+   
+  </div>
+    </main>
+{% endblock %}
